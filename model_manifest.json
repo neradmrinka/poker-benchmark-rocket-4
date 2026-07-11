@@ -8,7 +8,7 @@
   "repo_url": "https://github.com/browndev7777-alt/poker_reward_3",
   "repo_commit": "6623d8b11f7d564f7c8b2b6afb2a1da029b2f8d2",
   "artifact_basename": "current.joblib",
-  "artifact_sha256": "e149e546ba32c4c6dfa270674e6d73ab61d3bd1acb0bb46bf458724fb8a742a2",
+  "artifact_sha256": "339f46186fb555798dbdb13901b0ed62a6038f030edd23b1dcedacb48dab2a9a",
   "implementation_sha256": "18fab9de010b8c8210df69bae4ed4558839677dedb60c98c8cee305fc255a306",
   "implementation_files": [
     "neurons/miner.py",
@@ -33,7 +33,7 @@
   "holdout_source_dates": [
     "2026-07-11"
   ],
-  "trained_at": "2026-07-11T17:12:49.653421+00:00",
+  "trained_at": "2026-07-11T17:19:37.038875+00:00",
   "feature_schema_hash": "cf8daa606b060aa5",
   "holdout_auc": 0.9804,
   "holdout_accuracy": 0.9507
