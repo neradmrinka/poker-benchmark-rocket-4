@@ -6,7 +6,7 @@
   "framework": "ensemble-vote-v3",
   "license": "MIT",
   "repo_url": "https://github.com/browndev7777-alt/poker_reward_3",
-  "repo_commit": "6623d8b11f7d564f7c8b2b6afb2a1da029b2f8d2",
+  "repo_commit": "46eebb42a5999e98fe97528f6e5d8cae6f58eb6b",
   "artifact_basename": "current.joblib",
   "artifact_sha256": "339f46186fb555798dbdb13901b0ed62a6038f030edd23b1dcedacb48dab2a9a",
   "implementation_sha256": "18fab9de010b8c8210df69bae4ed4558839677dedb60c98c8cee305fc255a306",
