@@ -1,0 +1,287 @@
+{
+  "dates": {
+    "2026-05-26": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-05-27": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-05-28": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-05-29": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-05-30": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-05-31": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-01": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-02": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-03": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-04": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-05": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-06": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-07": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-08": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-09": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-10": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-11": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-12": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-13": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-14": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-15": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-16": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-17": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-18": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-19": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-20": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-21": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-22": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-23": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-24": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-25": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-26": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-27": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-06-28": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-06-29": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-06-30": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-07-01": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-07-02": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-07-03": {
+      "bots": 8,
+      "humans": 8,
+      "records": 2,
+      "sub_chunks": 16
+    },
+    "2026-07-04": {
+      "bots": 6,
+      "humans": 6,
+      "records": 2,
+      "sub_chunks": 12
+    },
+    "2026-07-05": {
+      "bots": 7,
+      "humans": 7,
+      "records": 2,
+      "sub_chunks": 14
+    },
+    "2026-07-06": {
+      "bots": 71,
+      "humans": 71,
+      "records": 18,
+      "sub_chunks": 142
+    },
+    "2026-07-07": {
+      "bots": 81,
+      "humans": 81,
+      "records": 21,
+      "sub_chunks": 162
+    },
+    "2026-07-08": {
+      "bots": 77,
+      "humans": 77,
+      "records": 20,
+      "sub_chunks": 154
+    },
+    "2026-07-09": {
+      "bots": 73,
+      "humans": 73,
+      "records": 19,
+      "sub_chunks": 146
+    },
+    "2026-07-10": {
+      "bots": 66,
+      "humans": 66,
+      "records": 17,
+      "sub_chunks": 132
+    },
+    "2026-07-11": {
+      "bots": 71,
+      "humans": 71,
+      "records": 18,
+      "sub_chunks": 142
+    }
+  },
+  "generated_at": "2026-07-11T17:12:25.422810+00:00"
+}

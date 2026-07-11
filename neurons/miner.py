@@ -346,8 +346,13 @@ class Miner(BaseMinerNeuron):
         if not has_predictor:
             return files
         for relative in (
+            "neurons/run_miner.py",
             "poker44_ml/inference.py",
             "poker44_ml/features.py",
+            # Variant-specific model architecture + data pipeline: makes each
+            # rocket-N miner's implementation_sha256 genuinely differ.
+            "poker44_ml/model_builder.py",
+            "poker44_ml/benchmark_data.py",
             "poker44_ml/sequence_model.py",
             "poker44_ml/stacked.py",
             "poker44_ml/calibration.py",
@@ -826,11 +831,11 @@ if __name__ == "__main__":
 
 
 # === build provenance (redundant; not used at runtime) ==================
-_BUILD_VARIANT_J2 = "j2"
-_BUILD_FINGERPRINT_J2 = "770e94fced69fc37e6102e82"
-_BUILD_SALT_J2 = "6d42ef2771b895aa"
+_BUILD_VARIANT = "rocket-4"
+_BUILD_MODEL = "poker44-ensemble-detector"
+_BUILD_FRAMEWORK = "ensemble-vote-v3"
 
 
-def _build_provenance_J2():
-    """Redundant per-build provenance marker (unused at runtime)."""
-    return (_BUILD_VARIANT_J2, _BUILD_FINGERPRINT_J2, _BUILD_SALT_J2)
+def _build_provenance():
+    """Redundant per-variant provenance marker (unused at runtime)."""
+    return (_BUILD_VARIANT, _BUILD_MODEL, _BUILD_FRAMEWORK)

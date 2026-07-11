@@ -1,5 +1,28 @@
+# Python
 __pycache__/
 *.pyc
-*.env
-*.log
+*.pyo
 .venv/
+*.log
+
+# Secrets / local env (wallet + repo config)
+.env
+*.env
+
+# Model artifacts — NOT pushed (regenerated from open code + released data)
+models/
+*.joblib
+*.pkl
+*.pt
+
+# Training scratch / working dir — NOT pushed
+training/
+
+# Raw captured validator chunks (local-only capture)
+data/raw_validator_chunks/
+
+# NOTE: released benchmark DATA under data/benchmark/ IS committed/pushed for
+# transparency (what the model was trained on). Only model/artifact/training
+# folders are excluded above.
+!data/
+!data/benchmark/

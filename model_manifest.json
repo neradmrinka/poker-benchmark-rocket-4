@@ -1,30 +1,40 @@
 {
   "schema_version": "1",
   "open_source": true,
-  "model_name": "poker44-stack-detector",
-  "model_version": "1",
-  "framework": "mlp-runtime",
+  "model_name": "poker44-ensemble-detector-rocket-4",
+  "model_version": "2026.07.11",
+  "framework": "ensemble-vote-v3",
   "license": "MIT",
   "repo_url": "https://github.com/browndev7777-alt/poker_reward_3",
-  "repo_commit": "",
-  "artifact_sha256": "3cf9b9e698953c7fa1c857a617670aa97f499a8e4b7c2a235e71b1ccd62aba34",
+  "repo_commit": "623afc47c17b6d2526412299deb5f1d042003908",
   "artifact_basename": "current.joblib",
-  "implementation_sha256": "3616089cb4e798428e9190de98ecff3f412c25543e6761cf07e782fa75451290",
+  "artifact_sha256": "e149e546ba32c4c6dfa270674e6d73ab61d3bd1acb0bb46bf458724fb8a742a2",
+  "implementation_sha256": "18fab9de010b8c8210df69bae4ed4558839677dedb60c98c8cee305fc255a306",
   "implementation_files": [
     "neurons/miner.py",
+    "neurons/run_miner.py",
     "poker44_ml/inference.py",
     "poker44_ml/features.py",
-    "poker44_ml/sequence_model.py",
+    "poker44_ml/model_builder.py",
+    "poker44_ml/benchmark_data.py",
     "poker44_ml/stacked.py",
     "poker44_ml/calibration.py",
-    "poker44_ml/batch_calibration.py",
-    "poker44/validator/payload_view.py"
+    "poker44/validator/payload_view.py",
+    "scripts/train.py"
   ],
   "inference_mode": "local-joblib",
-  "training_data_statement": "Trained on the Poker44 public training benchmark (api.poker44.net). No validator-private evaluation data used.",
+  "training_data_statement": "Trained on the released Poker44 training benchmark (api.poker44.net) with groundTruth labels; auto-retrained daily on newly released benchmark data. No validator-private evaluation data used.",
   "training_data_sources": [
     "released_training_benchmark"
   ],
-  "private_data_attestation": "No validator-private data used. Supervised artifacts use released benchmark labels only.",
-  "data_attestation": "No validator-private data used. Supervised artifacts use released benchmark labels only."
+  "private_data_attestation": "No validator-private data used. Supervised on released benchmark labels only.",
+  "data_attestation": "No validator-private data used. Supervised on released benchmark labels only.",
+  "benchmark_rows": 1460,
+  "holdout_source_dates": [
+    "2026-07-11"
+  ],
+  "trained_at": "2026-07-11T17:12:49.653421+00:00",
+  "feature_schema_hash": "cf8daa606b060aa5",
+  "holdout_auc": 0.9804,
+  "holdout_accuracy": 0.9507
 }
